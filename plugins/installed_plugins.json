@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "plugins": {
+    "warp@claude-code-warp": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jakub/.claude/plugins/cache/claude-code-warp/warp/2.0.0",
+        "version": "2.0.0",
+        "installedAt": "2026-04-20T14:26:10.250Z",
+        "lastUpdated": "2026-04-20T14:26:10.250Z",
+        "gitCommitSha": "0175f1fccf3e5063a349ab139bf897154ad0dbc6"
+      }
+    ]
+  }
+}

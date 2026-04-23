@@ -1,0 +1,14 @@
+history.jsonl
+cache/
+sessions/
+session-env/
+shell-snapshots/
+backups/
+file-history/
+agent-memory/
+downloads/
+telemetry/
+usage-data/
+ide/
+plans/
+projects/

@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/jakub/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-04-22T18:10:58.823Z"
+  },
+  "claude-code-warp": {
+    "source": {
+      "source": "github",
+      "repo": "warpdotdev/claude-code-warp"
+    },
+    "installLocation": "/Users/jakub/.claude/plugins/marketplaces/claude-code-warp",
+    "lastUpdated": "2026-04-20T14:26:09.951Z"
+  }
+}
